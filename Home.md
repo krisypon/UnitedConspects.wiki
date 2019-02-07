@@ -6,6 +6,8 @@ Viktorija Smetskaja, Vladislavs Abarovičs, Kristīne Berļizeva, Valērija Radz
 We are going to create a database for student:
 
 Model:
+
 Client < = > Server < = > Data base
+
 
 Student < = > conspects
