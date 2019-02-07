@@ -1,5 +1,3 @@
-Welcome to the UnitedConspects wiki!
-
 Our team "Dead inside":
 Viktorija Smetskaja, Vladislavs Abarovičs, Kristīne Berļizeva, Valērija Radzeniece
 
