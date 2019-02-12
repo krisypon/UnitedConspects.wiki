@@ -18,4 +18,5 @@ Our Progress:
 
 1st week:
 
-Updated MySQL and trying it
+Installing MySQL and trying it
+![Installing](https://raw.githubusercontent.com/krisypon/UnitedConspects/master/Screenshot%20from%202019-02-12%2021-00-32.png)
