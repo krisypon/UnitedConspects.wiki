@@ -14,9 +14,9 @@ https://realpython.com/python-sockets/
 
 
 
-Our Progress:
+__**Our Progress:**__
 
-1st week:
+_1st week:_
 
 Installing MySQL and trying it
 ![Installing](https://raw.githubusercontent.com/krisypon/UnitedConspects/master/Screenshot%20from%202019-02-12%2021-00-32.png)
