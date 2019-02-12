@@ -11,3 +11,11 @@ https://support.rackspace.com/how-to/installing-mysql-server-on-ubuntu/
 
 Socket Programming in Python:
 https://realpython.com/python-sockets/
+
+
+
+Our Progress:
+
+1st week:
+
+Updated MySQL and trying it
