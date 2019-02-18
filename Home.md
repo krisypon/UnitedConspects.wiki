@@ -10,7 +10,7 @@ _Kristīne Berļizeva_ - main developer, second tester
 
 _Valērija Radzeniece_ - main tester, design developer
 
-
+....................................................................................
 
 We are going to create a database for students.
 
