@@ -2,13 +2,15 @@ Welcome to the UnitedConspects wiki!
 
 Our team "Dead inside":
 
-Viktorija Smetskaja - team leader, speaker, tester, data base developer
+_Viktorija Smetskaja_ - team leader, speaker, tester, data base developer
 
-Vladislavs Abarovičs - team motivation, engineer & master of many things
+_Vladislavs Abarovičs_ - team motivation, engineer & master of many things
 
-Kristīne Berļizeva - main developer, second tester
+_Kristīne Berļizeva_ - main developer, second tester
 
-Valērija Radzeniece - main tester, design developer
+_Valērija Radzeniece_ - main tester, design developer
+
+
 
 We are going to create a database for students.
 
