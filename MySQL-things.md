@@ -9,8 +9,6 @@ https://www.w3schools.com/python/python_mysql_getstarted.asp
 
 https://support.rackspace.com/how-to/installing-mysql-server-on-ubuntu/
 
-Socket Programming in Python:
-https://realpython.com/python-sockets/
 
 
 
