@@ -16,7 +16,7 @@ _Valērija Radzeniece_ - main tester, design developer
 
 ![](https://github.com/krisypon/UnitedConspects/blob/master/Images/Diagrams/WhatsApp%20Image%202019-02-18%20at%2013.00.02.jpeg?raw=true)
 
-
+For database we have chosen MySQL.
 
 ### Other information
 
