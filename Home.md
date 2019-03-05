@@ -14,10 +14,8 @@ _Valērija Radzeniece_ - main tester, design developer
 
 ### Our project model and structure
 
-Client < = > Server < = > Data base
+![](https://github.com/krisypon/UnitedConspects/blob/master/Images/Diagrams/WhatsApp%20Image%202019-02-18%20at%2013.00.02.jpeg?raw=true)
 
-
-Student < = > conspects
 
 
 ### Other information
